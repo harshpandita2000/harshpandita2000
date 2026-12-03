@@ -16,21 +16,21 @@
 
 <img src="/assets/horizontal-divider-gradient.gif">
 <h3 align="center">🤝Links to Connect🤝</h3>
-<div align="center"">
+<div align="center">
     <a href="https://drive.google.com/file/d/1nwdG8i8u-WN3Lk06Wy6Ju9JMKDDNxkbu/view?usp=sharing">
-        <img src="https://www.reshot.com/preview-assets/icons/RK2HTZ6GUA/resume-RK2HTZ6GUA.svg" height="30" width="40" /></a>
+        <img src="/assets/resume.svg" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/harsh-pandita-dev/">
         <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn Badge" height="30" width="40" /></a>
     <a href="https://www.instagram.com/harsh_.pandita/">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/instagram.svg" alt="Instagram Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram Badge" height="30" width="40" /></a>
     <a href="https://leetcode.com/harshpandita/">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/leet-code.svg" alt="LeetCode Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode Badge" height="30" width="40" /></a>
     <a href="https://www.facebook.com/harsh.pandita.16">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
     <a href="mailto:panditaharsh32@gmail.com">
-        <img src="https://github.com/harshpandita2000/harshpandita2000/blob/main/assets/icons8-gmail.svg" alt="Gmail" height="30" width="40" /></a>
+        <img src="/assets/icons8-gmail.svg" alt="Gmail" height="30" width="40" /></a>
     <a href="https://auth.geeksforgeeks.org/user/harshpandita/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks Badge" height="30" width="40" /></a>
 </div>
 
 
