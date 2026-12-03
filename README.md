@@ -39,15 +39,10 @@
 
 <img src="/assets/horizontal-divider-gradient.gif">
 
-### :technologist: About Me
-
-<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.png"><img src="/assets/ey-logo-light.png" alt="EY" width="40"></picture> from <img src="/assets/india-flag.gif" width="100" alt="India">.</strong>
-
-Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow orchestration. I build agentic AI and enterprise automation solutions at EY, working across multi-agent systems, RAG, Copilot Studio, Azure AI Foundry, LangChain, Azure AI Search, and Microsoft Power Platform.
-
-- 🎓 B.Tech in Computer Science Engineering, JNTU College of Engineering Hyderabad (JNTUHCEH), 2019 - 2023
-- 🏅 Microsoft Certified: Azure AI Engineer Associate (AI-102) · Microsoft Certified: Azure AI Fundamentals (AI-900) · GitHub Copilot Certification (GH-300)
-- 🌐 Portfolio: [harshpandita2000.github.io](https://harshpandita2000.github.io/)
+<div align="center">
+  <a href="https://harshpandita2000.github.io/">
+  <img src="/assets/about-terminal.gif" alt="About Me: I am a Senior Software Engineer at EY from India. Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow orchestration. I build agentic AI and enterprise automation solutions at EY, working across multi-agent systems, RAG, Copilot Studio, Azure AI Foundry, LangChain, Azure AI Search, and Microsoft Power Platform. B.Tech in Computer Science Engineering, JNTU College of Engineering Hyderabad (JNTUHCEH), 2019 - 2023. Microsoft Certified: Azure AI Engineer Associate (AI-102), Azure AI Fundamentals (AI-900), GitHub Copilot (GH-300). Portfolio: harshpandita2000.github.io" width="100%"></a>
+</div>
 
 <!--
 
