@@ -41,7 +41,7 @@
 
 ### :technologist: About Me
 
-<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.svg"><img src="/assets/ey-logo-light.svg" alt="EY" width="40"></picture> from <img src="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/India_240-animated-flag-gifs.gif" width="100" alt="India">.</strong>
+<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.png"><img src="/assets/ey-logo-light.png" alt="EY" width="40"></picture> from <img src="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/India_240-animated-flag-gifs.gif" width="100" alt="India">.</strong>
 
 Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow orchestration. I build agentic AI and enterprise automation solutions at EY, working across multi-agent systems, RAG, Copilot Studio, Azure AI Foundry, LangChain, Azure AI Search, and Microsoft Power Platform.
 
