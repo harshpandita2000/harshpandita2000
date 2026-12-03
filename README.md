@@ -17,7 +17,7 @@
 <img src="/assets/horizontal-divider-gradient.gif">
 <h3 align="center">🤝Links to Connect🤝</h3>
 <div align="center">
-    <a href="https://drive.google.com/file/d/1nwdG8i8u-WN3Lk06Wy6Ju9JMKDDNxkbu/view?usp=sharing">
+    <a href="https://drive.google.com/file/d/1FG-PELeYBOlG41boYajaOy5OntPOxkQG/view?usp=drive_link">
         <img src="/assets/resume.svg" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/harsh-pandita-dev/">
         <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn Badge" height="30" width="40" /></a>
@@ -41,7 +41,7 @@
 
 ### :technologist: About Me
 
-<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.png"><img src="/assets/ey-logo-light.png" alt="EY" width="40"></picture> from <img src="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/India_240-animated-flag-gifs.gif" width="100" alt="India">.</strong>
+<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.png"><img src="/assets/ey-logo-light.png" alt="EY" width="40"></picture> from <img src="/assets/india-flag.gif" width="100" alt="India">.</strong>
 
 Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow orchestration. I build agentic AI and enterprise automation solutions at EY, working across multi-agent systems, RAG, Copilot Studio, Azure AI Foundry, LangChain, Azure AI Search, and Microsoft Power Platform.
 
@@ -77,9 +77,9 @@ Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow 
 
 ### :fire: My Stats
 [![GitHub Streak](https://streak-stats.demolab.com/?user=harshpandita2000&theme=highcontrast)](https://git.io/streak-stats)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harshpandita2000&langs_count=8)
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats? username=harshpandita2000&theme=github_dark" />
-![Leetcode Stats](https://leetcard.jacoblin.cool/harshpandita)[![GeeksForGeeks stats](https://geeks-for-geeks-stats-api-napiyo.vercel.app/?userName=harshpandita)](https://auth.geeksforgeeks.org/user/harshpandita/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=harshpandita2000&langs_count=8&theme=dark)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshpandita2000&theme=github_dark" />
+![Leetcode Stats](https://leetcard.jacoblin.cool/harshpandita)[![GeeksForGeeks stats](https://gfgstatscard.vercel.app/harshpandita)](https://auth.geeksforgeeks.org/user/harshpandita/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user)
 
 <br>
 </br>
@@ -90,7 +90,7 @@ Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow 
 
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/harshpandita2000/harshpandita2000/output/github-contribution-grid-snake.svg" />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshpandita2000&theme=react-dark&hide_border=true&color=00d668&line=00d668&point=8b007e" width="100%">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=harshpandita2000&theme=react-dark&hide_border=true&color=00d668&line=00d668&point=8b007e" width="100%">
   <br></br>
 </div>
 
