@@ -16,21 +16,21 @@
 
 <img src="/assets/horizontal-divider-gradient.gif">
 <h3 align="center">🤝Links to Connect🤝</h3>
-<div align="center"">
+<div align="center">
     <a href="https://drive.google.com/file/d/1nwdG8i8u-WN3Lk06Wy6Ju9JMKDDNxkbu/view?usp=sharing">
-        <img src="https://www.reshot.com/preview-assets/icons/RK2HTZ6GUA/resume-RK2HTZ6GUA.svg" height="30" width="40" /></a>
+        <img src="/assets/resume.svg" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/harsh-pandita-dev/">
         <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn Badge" height="30" width="40" /></a>
     <a href="https://www.instagram.com/harsh_.pandita/">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/instagram.svg" alt="Instagram Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram Badge" height="30" width="40" /></a>
     <a href="https://leetcode.com/harshpandita/">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/leet-code.svg" alt="LeetCode Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode Badge" height="30" width="40" /></a>
     <a href="https://www.facebook.com/harsh.pandita.16">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
     <a href="mailto:panditaharsh32@gmail.com">
-        <img src="https://github.com/harshpandita2000/harshpandita2000/blob/main/assets/icons8-gmail.svg" alt="Gmail" height="30" width="40" /></a>
+        <img src="/assets/icons8-gmail.svg" alt="Gmail" height="30" width="40" /></a>
     <a href="https://auth.geeksforgeeks.org/user/harshpandita/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user">
-        <img src="https://github.com/rahuldkjain/github-profile-readme-generator/blob/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks Badge" height="30" width="40" /></a>
+        <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks Badge" height="30" width="40" /></a>
 </div>
 
 
@@ -41,13 +41,19 @@
 
 ### :technologist: About Me
 
-<strong>I am a software engineer  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70"> at <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHo4YjN2ZDAxNmIwaWJyZ25taGE0c2NydGZrNm5uMmd1cTJqc2I0ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/YlBQ7RX7A84F0l8uVt/giphy.gif" width="120">from  <img src="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/India_240-animated-flag-gifs.gif" width="100">.
+<strong>I am a Senior Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="70" alt=""> at <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/ey-logo-dark.png"><source media="(prefers-color-scheme: light)" srcset="/assets/ey-logo-light.png"><img src="/assets/ey-logo-light.png" alt="EY" width="40"></picture> from <img src="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/India_240-animated-flag-gifs.gif" width="100" alt="India">.</strong>
+
+Agentic AI Engineer focused on enterprise agents, RAG, and multi-agent workflow orchestration. I build agentic AI and enterprise automation solutions at EY, working across multi-agent systems, RAG, Copilot Studio, Azure AI Foundry, LangChain, Azure AI Search, and Microsoft Power Platform.
+
+- 🎓 B.Tech in Computer Science Engineering, JNTU College of Engineering Hyderabad (JNTUHCEH), 2019 - 2023
+- 🏅 Microsoft Certified: Azure AI Engineer Associate (AI-102) · Microsoft Certified: Azure AI Fundamentals (AI-900) · GitHub Copilot Certification (GH-300)
+- 🌐 Portfolio: [harshpandita2000.github.io](https://harshpandita2000.github.io/)
 
 <!--
 
 - :seedling: Exploring <img height="19" width="30" src="https://skillicons.dev/icons?i=aws" alt="aws"/>
 - :zap: I diligently solve daily problems on platforms like LeetCode and others, providing detailed solutions on my GitHub repository to contribute to the knowledge-sharing community in computer science and programming.
-- :mailbox: How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-pandita-b7229b281/)</strong>
+- :mailbox: How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-pandita-b7229b281/)
 
 //-->
 
